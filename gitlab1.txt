@@ -1,1 +1,2 @@
 welcome to git pract
+2nd line is added 
